@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [v1.3.1] - 2026-12-24
+
+### Fixed
+- Bundle the Hardcharger ADBC driver 2.7.3. When a statement's answer was lost and the server had restarted before the driver sent it again, earlier drivers ran the statement a second time. Driver 2.7.3 fails with an error that says the statement may have run. Refreshes only read, so this matters for native queries that write.
+
 ## [v1.3.0] - 2026-11-20
 
 ### Changed
