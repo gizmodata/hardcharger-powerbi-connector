@@ -5,10 +5,10 @@
     "sha256": "861e4e1dbc60f58b7a8cda5f5364baa9d218ac367f09ad53d4cefa4605151656"
   },
   "hardchargerAdbc": {
-    "version": "2.7.0",
+    "version": "2.7.3",
     "repo": "gizmodata/hardcharger-adbc",
-    "asset": "libadbc_driver_hardcharger-v2.7.0-windows_amd64.tar.gz",
-    "sha256": "926fd6bddcca2f6f5946276eca2af8b5039eaf505ca77416027ad697e5a4c8bf"
+    "asset": "libadbc_driver_hardcharger-v2.7.3-windows_amd64.tar.gz",
+    "sha256": "caba247309e24de16155a27aff7b75acad3d83f1bd89defa3760c2f29a08319c"
   },
   "hardchargerServer": {
     "version": "2.7.0",
